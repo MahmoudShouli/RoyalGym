@@ -64,6 +64,7 @@
         <Reference Include="System.Xml"/>
     </ItemGroup>
     <ItemGroup>
+        <Compile Include="Data\MemberRepository.cs" />
         <Compile Include="Domain\IEnrollmentService.cs" />
         <Compile Include="Domain\IFingerprintMatcher.cs" />
         <Compile Include="Domain\IFingerprintScanner.cs" />
